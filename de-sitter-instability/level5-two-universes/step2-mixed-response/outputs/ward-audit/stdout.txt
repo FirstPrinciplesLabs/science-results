@@ -1,0 +1,61 @@
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+mpmath already loaded from default channel
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+BD COMPOSITE NORMALIZATION AND WARD AUDIT
+No fitted contact, normalization, additive F constant, determinant or root search.
+sigma = 0.00014397800187
+F = 263.86801124552034688590510456190573
+Pi0 = 1832901.9708894133576304939777247654
+B from supplied gamma expression = 527.78667994663014317658549746387732
+B from independent BD asymptotic = 527.78667994663014317658549746387732
+Relative B discrepancy = 0.0
+s=0  Pi_R=1832901.9708894133576304939777247654  F_omega=-1055.5058208031180892560918541605828
+s=1e-4  Pi_R=897655.33764822733010594245325205049  F_omega=-516.89036056913054223164911559751146
+s=1e-3  Pi_R=160472.64067018339751115368804211923  F_omega=-92.341366019088271547734251858208192
+s=1e-2  Pi_R=17368.298355037226771163099630466595  F_omega=-9.9262828549183907437638531365322961
+s=0.1  Pi_R=1700.9671283425538954966096746677551  F_omega=-0.90134229518941332353038865198787348
+s=1  Pi_R=131.93717152982282299875397298303402  F_omega=-0.0084434319701948214514373530138388758
+s=3  Pi_R=29.310341347928696361106359588073161  F_omega=-0.17098528854495231654696705348160824
+
+Independent S4 position-space subtracted harmonic integrals
+{"l": 1, "q": "4.0", "direct_Pi_minus_Pi0": "-1832770.0337178835348074934325109832", "spectral_Pi_minus_Pi0": "-1832770.0337178835348074952237517823", "direct_minus_spectral": "1.7912407990721496082550478056628285e-18", "position_precision_partition_indicator": "3.9220541523135180441611943333778281e-31", "Pi_position_with_unchanged_anchor": "131.93717152982282300054521378210617"}
+{"l": 3, "q": "18.0", "direct_Pi_minus_Pi0": "-1832872.660548065428934110626838894", "spectral_Pi_minus_Pi0": "-1832872.6605480654289341328713651773", "direct_minus_spectral": "2.2244526283297423111207452236197716e-17", "position_precision_partition_indicator": "3.9222134725906125224499636610123935e-31", "Pi_position_with_unchanged_anchor": "29.310341347928696383350885871370584"}
+
+Separated-point spectral decomposition checks; these can take several minutes.
+{"x": "0", "Z": "-1.0", "cutoff": 24, "order": 12, "BD_product": "69629.670014158879447163220478971049", "light_term": "69629.669927568079951081617120045877", "principal_continuum": "0.000086590799495259532076368293724311143", "product_minus_spectral": "8.2207128255687774486596835219385954e-16", "continuum_refinement": "-8.2205426628563819851130757209068795e-16"}
+{"x": "0", "Z": "-1.0", "cutoff": 24, "order": 24, "BD_product": "69629.670014158879447163220478971049", "light_term": "69629.669927568079951081617120045877", "principal_continuum": "0.000086590799496081586342653931918641148", "product_minus_spectral": "1.7016271239550535963522469227664097e-20", "continuum_refinement": "-4.1813027423660560759267545834175822e-33"}
+{"x": "0", "Z": "-1.0", "cutoff": 32, "order": 24, "BD_product": "69629.670014158879447163220478971049", "light_term": "69629.669927568079951081617120045877", "principal_continuum": "0.000086590799496081586342653931922822451", "product_minus_spectral": "1.7016271239546354660780103171588171e-20", "continuum_refinement": "0.0"}
+{"x": "0.25", "Z": "-0.5", "cutoff": 24, "order": 12, "BD_product": "69632.706674927440315222544449508482", "light_term": "69632.706527595980998280296494986456", "principal_continuum": "0.00014733145931584617123875732206882754", "product_minus_spectral": "1.096076715764703615831867558331927e-15", "continuum_refinement": "-1.0960512063651277276452681387874275e-15"}
+{"x": "0.25", "Z": "-0.5", "cutoff": 24, "order": 24, "BD_product": "69632.706674927440315222544449508482", "light_term": "69632.706527595980998280296494986456", "principal_continuum": "0.00014733145931694222244086558548544988", "product_minus_spectral": "2.5513656440199209529662499353170175e-20", "continuum_refinement": "-4.2568643110229302429548536859389464e-24"}
+{"x": "0.25", "Z": "-0.5", "cutoff": 32, "order": 24, "BD_product": "69632.706674927440315222544449508482", "light_term": "69632.706527595980998280296494986456", "principal_continuum": "0.00014733145931694222244512244979647281", "product_minus_spectral": "2.5509399575888186599419544499484236e-20", "continuum_refinement": "0.0"}
+
+VALIDATION SUMMARY
+{
+  "F": "263.86801124552034688590510456190573",
+  "Pi0": "1832901.9708894133576304939777247654",
+  "B_asymptotic_relative_error": "0.0",
+  "Pi_q4_required_by_supplied_identity": "131.93928253978486983570089180681923",
+  "Pi_q4_spectral": "131.93717152982282299875397298303402",
+  "Pi_q4_position": "131.93717152982282300054521378210617",
+  "spectral_minus_required": "-0.0021110099620468369469188237852105616",
+  "pure_gauge_residual_spectral": "-0.0084434319701948214514373530138388758",
+  "pure_gauge_residual_position": "-0.0084434319701948142869899552674773032",
+  "Ward_absolute_tolerance": "0.000000001",
+  "Ward_pass": false,
+  "static_R_residual": "1.3749582095860188586341254806325714e-61",
+  "subtracted_transform_position_agreement": true,
+  "subtracted_transform_absolute_tolerance": "0.00000001",
+  "separated_point_spectral_agreement": true,
+  "separated_point_absolute_tolerance": "0.000000001",
+  "Ward_residual_plus_1_over_12pi2": "-7.1644473977463615725190666925704828e-18",
+  "position_Ward_residual_plus_1_over_12pi2": "2.9797640865449510200934524276411945e-50",
+  "changes_to_local_contacts_or_F": "none",
+  "bubble_correction_applied": "none",
+  "error_estimates": "Empirical refinements, not certified bounds",
+  "spectral_inversion_status": "Asymptotic residue derived analytically; candidate continuum checked by conformal/UV limits and separated-point reconstruction, not a complete analytic inversion proof",
+  "conclusion": "The supplied spectral measure and subtracted resolvent survive these independent position-space checks, but the unchanged Step B identity does not. There is no justified bubble correction in these tests. The finite mismatch must be traced to the compatibility of the stated Wick-square renormalization and local Weyl identity; a static scaling check does not test its derivative contact. No forced pass is reported."
+}

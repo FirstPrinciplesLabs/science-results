@@ -1,0 +1,95 @@
+Loading numpy, openblas, scipy
+Loaded numpy, openblas, scipy
+numpy already loaded from default channel
+scipy already loaded from default channel
+Loading mpmath, sympy
+Loaded mpmath, sympy
+DE SITTER HADAMARD CONTACT: POINT-SPLITTING AND SCHEME AUDIT
+H=mu=1; BD; sigma=0.00014397800187
+Prescription: supplied-F-compatible completion; not unmodified H0.
+The finite R shift is derived from U/d, not from a bubble residual.
+F=263.8680112455203468859051; Pi(0)=1832901.970889413357630494
+No determinant or root search. No fitted normalization.
+
+Point-splitting finite difference: -H**2/(24*pi**2)
+Independent conformal-coordinate difference: k/(12*pi**2)
+Symbolic mixed reciprocity, general q: 0
+Symbolic s=1 cancellation using analytic Ward sum rule: 0
+
+FULL INFINITE-INTERVAL SPECTRAL CONVERGENCE
+order=12 split=32 max|Delta continuum|=5.84498e-14 max|Delta derivative|=3.24324e-14
+order=24 split=32 max|Delta continuum|=2.42861e-17 max|Delta derivative|=5.63785e-17
+order=48 split=32 max|Delta continuum|=2.25514e-17 max|Delta derivative|=2.77556e-17
+order=96 split=32 max|Delta continuum|=0.00000e+00 max|Delta derivative|=0.00000e+00
+order=96 split=16 max|Delta continuum|=2.42861e-17 max|Delta derivative|=1.99493e-17
+order=96 split=64 max|Delta continuum|=1.38778e-17 max|Delta derivative|=2.25514e-17
+order=96 split=128 max|Delta continuum|=3.29597e-17 max|Delta derivative|=1.47451e-17
+
+INDEPENDENT NUMERICAL SPECTRAL WARD TEST
+(4-2 sigma)Pi(4)-2F-(sigma-2)/(8 pi^2) = -7.164447397746361572519067e-18
+Empirical continuum-propagated refinement indicator = 1.73050e-13
+This residual was not used to choose any coefficient.
+
+COMPLETED EXTERNAL TRACE RESPONSES
+s      F_R|sigma                   T_sigma                       T_R
+0      43.97940920012992038567049    0.01688791051835085623571796  -0.004291723359152053336352905
+  mixed Ward=5.805580332106080661678394e-84; reconstructed energy residuals=0.0, -7.540367562697307985555106e-88
+1e-4   21.53871378804138906958005    -269.2908425231146758282539   0.002170041787569381715094005
+  mixed Ward=0.0; reconstructed energy residuals=-5.692349145872909420095309e-84, -2.129012472231307784495723e-88
+1e-3   3.850445450215834259197748    -481.5653426488389758172728   0.007262396697836564720003168
+  mixed Ward=0.0; reconstructed energy residuals=7.540367562697307985555106e-85, -8.3601861714020283199221e-88
+1e-2   0.416728352439306406869457    -522.772912831994286257917    0.008240457671588305895776927
+  mixed Ward=0.0; reconstructed energy residuals=-3.361998550621306387159503e-84, 1.60232810707317794693046e-87
+0.1    0.04068147828417900747168685  -527.2856785264348321590986   0.00822014890108716849409942
+  mixed Ward=0.0; reconstructed energy residuals=-8.750847902095649160836219e-84, -4.398547744906762991573812e-88
+1      0.002110347470863877923044831 -527.736022491040693768228    0.004712772671152347716133497
+  mixed Ward=0.0; reconstructed energy residuals=4.118046071574423134511162e-84, 5.580993121495483311600506e-104
+3      -0.001583212436655662526851336-527.6695275687011559456825   -0.01917417125664277156701479
+  mixed Ward=0.0; reconstructed energy residuals=0.0, 0.0
+
+STATIC H AND MASS DERIVATIVE CHECKS (unrounded arithmetic)
+{
+  "F_R_minus_F_H_over_24": "-2.245879376284901016984025e-81",
+  "T_R_minus_T_H_over_24": "3.233560956470028907805548e-85",
+  "T_sigma_minus_direct_derivative": "2.694828387016478200707904e-80"
+}
+step=1e-2 F_H error=0.1055581810390615994805308 T_H error=-0.00001030086544432281722659888 T_sigma error=-8.254705007221485410065521e-15
+step=1e-3 F_H error=0.001055581810474172324652195 T_H error=-0.0000001030086544552584456809343 T_sigma error=-8.254705007220670376873118e-17
+step=1e-4 F_H error=0.00001055581810475007864094921 T_H error=-1.030086544553787449803815e-9 T_sigma error=-8.254705007220662226541194e-19
+step=1e-5 F_H error=0.0000001055581810475016219486962 T_H error=-1.030086544553799479730325e-11 T_sigma error=-8.254705007220662145037875e-21
+step=1e-6 F_H error=1.055581810475016303040883e-9 T_H error=-1.030086544553799600029589e-13 T_sigma error=-8.254705007220662144222842e-23
+step=1e-8 F_H error=1.055581810475016303884777e-13 T_H error=-1.030086544553799601244612e-17 T_sigma error=-8.25470500722066214421461e-27
+
+q=4 CURVATURE CONTINUATION CHECK
+|delta q|=1e-2 max difference=0.000009602288229326216531955473
+|delta q|=1e-3 max difference=0.0000009583247153589216880643513
+|delta q|=1e-4 max difference=9.581347588702273659600945e-8
+|delta q|=1e-5 max difference=9.581157679301094969900477e-9
+|delta q|=1e-6 max difference=9.581138704229600836699148e-10
+
+VALIDATION AND SCOPE
+{
+  "completion": "F-compatible local covariant prescription",
+  "unmodified_H0_matches_supplied_F": false,
+  "forced_F_shift": "R/(288*pi^2)",
+  "forced_action_shift": "-integral sqrt(-g) sigma R/(576*pi^2)",
+  "extra_R_squared_or_Weyl_squared_added": false,
+  "contact_fitted_to_spectral_residual": false,
+  "symbolic_mixed_reciprocity_general_q": true,
+  "symbolic_gauge_cancellation_using_analytic_Ward_sum_rule": true,
+  "spectral_Ward_residual": "-7.164447397746361572519067e-18",
+  "spectral_Ward_absolute_1e_minus9_pass": true,
+  "static_checks": {
+    "F_R_minus_F_H_over_24": "-2.245879376284901016984025e-81",
+    "T_R_minus_T_H_over_24": "3.233560956470028907805548e-85",
+    "T_sigma_minus_direct_derivative": "2.694828387016478200707904e-80"
+  },
+  "independent_tensor_kernel_conservation_test": false,
+  "energy_checks_are_reconstruction_identities": true,
+  "s1_curvature_response": "analytic continuation, not direct response of a pure gauge",
+  "numerical_precision": "85-digit local/pole; float64 full continuum; empirical convergence",
+  "strict_unmodified_common_Hadamard_interpretation": "incompatible with supplied F by -R/(288*pi^2)"
+}
+
+All numbers in this stdout were evaluated by this invocation.
+Read hadamard_contact_derivation.txt for the precise scheme qualification.

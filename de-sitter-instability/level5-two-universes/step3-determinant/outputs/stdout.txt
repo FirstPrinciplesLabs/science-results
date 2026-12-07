@@ -1,0 +1,70 @@
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+mpmath already loaded from default channel
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+MODEL-SPECIFIC CONSTRAINED DE SITTER DETERMINANT
+BD; signature (-,+,+,+); leading N; mu=1; corrected Step B baseline.
+m2=0.1201 xi=-0.01 lambda=0.000001
+G_N N=0.0001 Lambda=2.980095932692044 kappa=0.0025132741228718345907701147066236
+See derivation for auxiliary action, contacts, normalization, and constraints.
+
+Historical A/B regression: all absolute differences below 1e-9.
+
+QUOTED CANDIDATE: H=1, sigma=0.00014397800187
+gap residual = -4.2533911476508507603176224908287e-15
+reduced Einstein trace residual = 1.8029106459430096371892649017906e-12
+full auxiliary Einstein trace residual = -5.891023913608683117283508515008e-12
+Friedmann residual (full auxiliary) = 1.472755978402170779320877128752e-12
+Lambda required by reduced trace = 2.9800959326915932723385142475907
+Self-consistent within stated 1e-11 rounding tolerance: True
+
+NEARBY BACKGROUND AT THE SPECIFIED LAMBDA
+H = 0.99999999999999999530126972262213; sigma = 0.00014397800187325895922009145434719; sigma/H^2 = 0.00014397800187325896057311904770369
+Delta H = -4.6987302773778674618832824970821e-18; Delta sigma = 3.2589592200914543471939560420014e-15
+gap residual = -1.1978188055326452789553683570167e-87
+Einstein trace residual = 3.7500761345147945048160725795018e-84
+full auxiliary Einstein residual = 1.5844825705081276513646462158968e-84
+Friedmann residual = -3.9612064262703191284116155397419e-85
+
+DETERMINANT: quoted_H1_rounding_consistent
+Normalization D=-det M; D -> 1+lambda Pi/6 as G -> 0.
+s          D(s)                              |D96-D48|
+0          -4.2402929531749844219271031731255  0.0
+1e-4       -1.5628108192668087322151069070004  2.4120339e-27
+1e-3       0.5476415778158904281110567767117   1.4118881e-26
+1e-2       0.95732955546524534766001340160347  1.2661054e-24
+0.1        1.0021827083091237439400374810583   1.0190196e-24
+1          1.0066657065523528783894999492622   4.6737859e-21
+3          1.0068945039894261748366252915767   0.0
+s=1 external spectral Ward residual = -7.1644473977463615725190666925705e-18
+STATIC CHECK: direct dLambda/dH = -19.488376961899628676308303151707
+STATIC CHECK: 6H D(0)/A11 = -19.488376961899628676308303151707
+STATIC CHECK: maximum Jacobian/slope discrepancy = 1.0295115178936057836277904346943e-83
+gap-branch finite difference step 1e-4: slope=-19.656778370306477332769227494867; error=-0.16840140840684865646092434315995
+gap-branch finite difference step 1e-6: slope=-19.488393872227103872966919365893; error=-0.000016910327475196658616214185796173
+gap-branch finite difference step 1e-8: slope=-19.488376962708503770275732545612; error=-8.0887509396742939390455576407836e-10
+
+DETERMINANT: nearby_solved_branch
+Normalization D=-det M; D -> 1+lambda Pi/6 as G -> 0.
+s          D(s)                              |D96-D48|
+0          -4.2402929529380552224660641167598  0.0
+1e-4       -1.5628108191805355631553000596121  1.8090254e-27
+1e-3       0.54764157782700039773085852897128  2.8237762e-26
+1e-2       0.95732955546621802051297229317946  1.4963064e-24
+0.1        1.0021827083090745104598459534042   1.3187313e-24
+1          1.0066657065522022611986248543357   3.6686154e-21
+3          1.0068945039892689331059159948774   5.526832e-20
+s=1 external spectral Ward residual = 1.8109935885580982242493682829403e-17
+STATIC CHECK: direct dLambda/dH = -19.488376961017147896782372765471
+STATIC CHECK: 6H D(0)/A11 = -19.488376961017147896782372765471
+STATIC CHECK: maximum Jacobian/slope discrepancy = 8.2360921431488462690223234775547e-84
+gap-branch finite difference step 1e-4: slope=-19.656778370306242380051415914959; error=-0.16840140928909448326904314948797
+gap-branch finite difference step 1e-6: slope=-19.488393872226869677665601093425; error=-0.000016911209721780883228327953939249
+gap-branch finite difference step 1e-8: slope=-19.488376962708269575053121954568; error=-0.0000000016911216782707491890963350075848
+
+Completed requested determinant samples and static slope checks.
+No determinant zero/root search; no exhaustive background branch count.
+Continuum refinement indicators are not certified error bounds.

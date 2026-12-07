@@ -1,0 +1,41 @@
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+mpmath already loaded from default channel
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+STEP D: retarded complex spectrum; corrected Step C model and contacts.
+z=s_phys/H is dimensionless; q=z(z+3); Re(z)>0, |z|<=3.
+For exp(s_phys t), physical growth e-folding time = 1/(H Re(z)).
+The same duration in scale-factor e-folds Ht is 1/Re(z), NOT 1/(H Re(z)).
+BACKGROUND SEARCH: H in [0.9,1.1]; physical BD sector sigma>0.
+Eliminate F on the gap equation, scan both algebraic mass branches.
+  grid 1001 : 2 verified backgrounds
+  grid 2001 : 2 verified backgrounds
+  grid 4001 : 2 verified backgrounds
+REFERENCE z= 0  |Delta Pi|= 3.04939777247653514291140149317e-14  |Delta D|= 0.0
+REFERENCE z= 1e-4  |Delta Pi|= 4.05754441860890677927188675168e-15  |Delta D|= 0.0
+REFERENCE z= 1e-3  |Delta Pi|= 1.15368465398744044938345922223e-15  |Delta D|= 0.0
+REFERENCE z= 1e-2  |Delta Pi|= 1.63289365846779824750026748255e-16  |Delta D|= 0.0
+REFERENCE z= 0.1  |Delta Pi|= 5.5587296772158910487746177067e-18  |Delta D|= 0.0
+REFERENCE z= 1  |Delta Pi|= 2.57240963708194876099160735784e-18  |Delta D|= 0.0
+REFERENCE z= 3  |Delta Pi|= 4.13313821556556889685591204455e-17  |Delta D|= 0.0
+
+BRANCH 0 H= 0.997303950994231182591406768727 sigma= 0.00075447780285275539380349295919
+ residuals 5.60003194234643892806763936949e-68 -1.72663546314499465505812276425e-65
+  contour refinement 0 {"zeros_minus_poles": 0, "winding": -2.383431615544424e-18, "log_derivative_integral": {"real": -2.5236334752823316e-19, "imag": -1.2499535033556505e-18}, "quadrature_error_estimate": 1.51201619966963e-15, "minimum_sampled_modulus": 0.8091807272215031, "boundary_samples": 1784}
+  contour refinement 1 {"zeros_minus_poles": 0, "winding": -2.3812746638561486e-18, "log_derivative_integral": {"real": -2.5020639583995767e-19, "imag": -1.252110455043926e-18}, "quadrature_error_estimate": 1.5120162273927843e-15, "minimum_sampled_modulus": 0.8091807272215031, "boundary_samples": 1784}
+  contour refinement 2 {"zeros_minus_poles": 0, "winding": -2.3855885672326995e-18, "log_derivative_integral": {"real": -2.5452029921650866e-19, "imag": -1.2413256966025485e-18}, "quadrature_error_estimate": 1.5120161580849723e-15, "minimum_sampled_modulus": 0.8091807272215031, "boundary_samples": 1784}
+
+BRANCH 1 H= 0.999999999999999995301269722622 sigma= 0.000143978001873258959220091454347
+ residuals -6.906223092676403919957154736e-67 1.1274503015629486044070182501e-63
+  contour refinement 0 {"zeros_minus_poles": 1, "winding": 1.0, "log_derivative_integral": {"real": 1.0000000000000004, "imag": -6.1336291493126685e-18}, "quadrature_error_estimate": 1.6265341257658357e-14, "minimum_sampled_modulus": 1.006894503989269, "boundary_samples": 1804}
+  contour refinement 1 {"zeros_minus_poles": 1, "winding": 1.0, "log_derivative_integral": {"real": 1.0000000000000004, "imag": -6.135853505741203e-18}, "quadrature_error_estimate": 1.626534142101727e-14, "minimum_sampled_modulus": 1.006894503989269, "boundary_samples": 1848}
+  contour refinement 2 {"zeros_minus_poles": 1, "winding": 1.0000000000000002, "log_derivative_integral": {"real": 1.0000000000000004, "imag": -6.123788057234912e-18}, "quadrature_error_estimate": 1.626534142101727e-14, "minimum_sampled_modulus": 1.006894503989269, "boundary_samples": 1884}
+  ROOT {"s_over_H_real": "0.000404094698495011", "s_over_H_imag": "0", "absolute_D_residual": 1.7788216143356704e-17, "newton_error_indicator": 8.831789633438318e-21, "quadrature_root_shift": 0.0, "local_winding": 1.0, "physical_growth_rate_real": 0.00040409469849501104, "physical_e_folding_time": 2474.6674572181896, "scale_factor_e_folds_per_growth_e_fold": 2474.6674572181896}
+
+FINAL STATUS: numerical_results_with_certification_blockers
+CERTIFICATION BLOCKER: Background scan refinement is empirical, not an interval proof excluding all tangent or narrowly separated branches, even inside [0.9,1.1].
+CERTIFICATION BLOCKER: Spectral-tail, floating-point and contour error estimates are not rigorous enclosures. A formally certified stability verdict is therefore withheld; numerical counts are labeled as such.
+No global completeness claim outside [0.9,1.1]; no stability claim from real sign changes.

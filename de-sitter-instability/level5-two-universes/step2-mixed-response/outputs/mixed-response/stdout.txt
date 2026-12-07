@@ -1,0 +1,88 @@
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+mpmath already loaded from default channel
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+STEP B: PRESCRIPTION AUDIT AND LITERAL RESPONSE RECOMPUTATION
+No new local term is derived or applied; no Ward-consistent completion is claimed.
+sigma=0.00014397800187; H=mu=1; BD; homogeneous k=0
+F=263.8680112455203468859051046; Pi(0)=1832901.970889413357630493978
+Local/discrete arithmetic: 85 digits. Continuum: float64 full gamma density.
+
+INFINITE-INTERVAL QUADRATURE REFINEMENT
+order= 12, split=   32, max continuum difference=5.844977279956e-14
+order= 24, split=   32, max continuum difference=2.428612866368e-17
+order= 48, split=   32, max continuum difference=2.255140518770e-17
+order= 96, split=   32, max continuum difference=0.000000000000e+00
+order= 96, split=   16, max continuum difference=2.428612866368e-17
+order= 96, split=   64, max continuum difference=1.387778780781e-17
+order= 96, split=  128, max continuum difference=3.295974604356e-17
+
+INHERITED ANSATZ VALUES: NOT WARD-CERTIFIED PHYSICAL RESPONSES
+s=0  F_R|sigma=43.97940920012992038567049392  external T_sigma=0.01688791051835085623571795648  external T_R=-0.00429172335915205333635290454
+    inherited F_omega=-1055.505820803118089256091854; reconstruction residuals=0.0, -7.540367562697307985555105723e-88
+s=1e-4  F_R|sigma=21.53871381442997271034692094  external T_sigma=-269.2908422064754226559856513  external T_R=0.002170094560937287704063468883
+    inherited F_omega=-516.8903605691305422316491156; reconstruction residuals=-4.053827274498784394834184088e-84, -6.98978204873000984183445805e-88
+s=1e-3  F_R|sigma=3.850445714359209311274711013  external T_sigma=-481.5653394814965579979430832  external T_R=0.007262924946555833526733503654
+    inherited F_omega=-92.34136601908827154773425186; reconstruction residuals=6.213262871662581780097407116e-84, 1.506109875153342506489782836e-87
+s=1e-2  F_R|sigma=0.4167310198795263836941255085  external T_sigma=-522.7728810635814983999282826  external T_R=0.008245792167975546565177514776
+    inherited F_omega=-9.926282854918390743763853137; reconstruction residuals=3.667634782495970604174003424e-84, 4.712729726685817490971941077e-89
+s=0.1  F_R|sigma=0.04071103410972959907544664191  external T_sigma=-527.2853513434459871100450148  external T_R=0.008279256296799645309147291292
+    inherited F_omega=-0.901342295189413323530388652; reconstruction residuals=-3.86066819210102168860421413e-84, -2.576292250588246895064661122e-87
+s=1  F_R|sigma=undefined  external T_sigma=-527.7318007750555963610844904  external T_R=undefined
+    inherited F_omega=-0.008443431970194821451437353014; reconstruction residuals=-2.059023035787211567255580869e-84, 0.0
+s=3  F_R|sigma=-0.002035539149344670435082941113  external T_sigma=-527.6505298467682176135367256  external T_R=-0.02007875955692450199454466003
+    inherited F_omega=-0.1709852885449523165469670535; reconstruction residuals=-8.236092143148846269022323478e-84, -1.608611746708759036918422554e-86
+
+ACTUAL PURE-GAUGE OBSTRUCTION AT s=1
+W=-0.008443431970194821451437353014
+Diagnostic only: W+1/(12 pi^2)=-7.164447397746361572519066693e-18
+No cancellation-based correction is applied.
+
+GENERAL-s PURE-GAUGE KINEMATICS; NOT AN INDEPENDENT RESPONSE TEST
+s=0 delta R=0.0; projected scalar response=0.0
+s=1e-4 delta R=0.0; projected scalar response=0.0
+s=1e-3 delta R=0.0; projected scalar response=0.0
+s=1e-2 delta R=0.0; projected scalar response=0.0
+s=0.1 delta R=0.0; projected scalar response=0.0
+s=1 delta R=0.0; projected scalar response=degenerate; conformal Ward obstruction above
+s=3 delta R=0.0; projected scalar response=0.0
+
+STATIC ANALYTIC CHECKS OF THE INHERITED ANSATZ
+{
+  "F_R_static_minus_H_derivative_over_24": "-2.245879376284901016984024833e-81",
+  "external_T_R_static_minus_H_derivative_over_24": "3.233560956470028907805547837e-85",
+  "external_T_sigma_static_minus_direct_derivative": "2.694828387016478200707904399e-80",
+  "Pi0_plus_F_sigma": "0.0"
+}
+step=1e-2 F_H error=0.1055581810390615994805307868 T_H error=-0.00001030086544432281722659887859 T_sigma error=-8.254705007221485410065520613e-15
+step=1e-3 F_H error=0.001055581810474172324652195423 T_H error=-0.0000001030086544552584456809342991 T_sigma error=-8.254705007220670376873118389e-17
+step=1e-4 F_H error=0.00001055581810475007864094920661 T_H error=-1.030086544553787449803814522e-9 T_sigma error=-8.254705007220662226541194368e-19
+step=1e-5 F_H error=0.0000001055581810475016219486962438 T_H error=-1.030086544553799479730324678e-11 T_sigma error=-8.254705007220662145037875128e-21
+step=1e-6 F_H error=1.055581810475016303040882617e-9 T_H error=-1.030086544553799600029589436e-13 T_sigma error=-8.254705007220662144222841935e-23
+step=1e-8 F_H error=1.055581810475016303884777211e-13 T_H error=-1.03008654455379960124461201e-17 T_sigma error=-8.2547050072206621442146101e-27
+
+FINAL STATUS
+{
+  "new_contact_derived": false,
+  "new_contact_applied": false,
+  "pure_gauge_W_s1": "-0.008443431970194821451437353014",
+  "diagnostic_W_plus_1_over_12pi2": "-7.164447397746361572519066693e-18",
+  "pure_gauge_s1_pass_at_absolute_1e_minus9": false,
+  "independent_general_q_Ward_test_completed": false,
+  "independent_stress_conservation_test_completed": false,
+  "density_residuals_are_reconstruction_identities": true,
+  "ward_consistent_step_b_completed": false,
+  "static_checks": {
+    "F_R_static_minus_H_derivative_over_24": "-2.245879376284901016984024833e-81",
+    "external_T_R_static_minus_H_derivative_over_24": "3.233560956470028907805547837e-85",
+    "external_T_sigma_static_minus_direct_derivative": "2.694828387016478200707904399e-80",
+    "Pi0_plus_F_sigma": "0.0"
+  },
+  "missing_input": "Exact bilocal common Hadamard subtraction and conserved stress point-splitting prescription",
+  "numerics": "85-digit local/discrete arithmetic; float64 continuum; empirical refinements"
+}
+All displayed numerical values above were computed by this invocation.
+No independent point-splitting derivation or successful physical Ward completion is claimed.

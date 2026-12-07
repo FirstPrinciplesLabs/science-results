@@ -1,0 +1,270 @@
+{
+  "status": "numerical_results_with_certification_blockers",
+  "backgrounds": [
+    {
+      "index": 0,
+      "H": "0.997303950994231182591406768727",
+      "sigma": "0.00075447780285275539380349295919",
+      "sigma_over_H2": "0.000758562532628073318970610636053",
+      "gap_residual": "5.60003194234643892806763936949e-68",
+      "Einstein_residual": "-1.72663546314499465505812276425e-65",
+      "bubble_discrete_poles_z": [
+        {
+          "real": "-0.000505750985761982082080858775209",
+          "imag": "0.0"
+        },
+        {
+          "real": "-2.99949424901423801791791914122",
+          "imag": "0.0"
+        }
+      ],
+      "continuum_singular_set": "z=-3/2 +/- i u, u>=0; outside the closed right half-disk",
+      "Ward_removable_points_z": [
+        "1",
+        "-4"
+      ],
+      "Ward_residual": {
+        "real": "-9.02882321407532354276535140598e-18",
+        "imag": "0.0"
+      },
+      "determinant_poles_inside": 0,
+      "pole_reason": "D is linear in Pi and f_R; all supplied spectral poles are left of Re(z)=0; q=4 is Ward-removable; no A11 division.",
+      "argument_principle_refinements": [
+        {
+          "zeros_minus_poles": 0,
+          "winding": 6.535563615474756e-19,
+          "log_derivative_integral": {
+            "real": -4.5225884523916484e-18,
+            "imag": 2.0210637319141407e-18
+          },
+          "quadrature_error_estimate": 1.5120162412543764e-15,
+          "minimum_sampled_modulus": 0.8091807272215031,
+          "boundary_samples": 1784
+        },
+        {
+          "zeros_minus_poles": 0,
+          "winding": 6.55713313235751e-19,
+          "log_derivative_integral": {
+            "real": -4.515578359404753e-18,
+            "imag": 2.0167498285375895e-18
+          },
+          "quadrature_error_estimate": 1.5120161858080677e-15,
+          "minimum_sampled_modulus": 0.8091807272215031,
+          "boundary_samples": 1784
+        },
+        {
+          "zeros_minus_poles": 0,
+          "winding": 6.524778857033379e-19,
+          "log_derivative_integral": {
+            "real": -4.524745404079924e-18,
+            "imag": 2.0264561111348294e-18
+          },
+          "quadrature_error_estimate": 1.5120161303619161e-15,
+          "minimum_sampled_modulus": 0.8091807272215031,
+          "boundary_samples": 1784
+        }
+      ],
+      "numerical_zero_count": 0,
+      "A11_zero_count_diagnostic": {
+        "zeros_minus_poles": 0,
+        "winding": 2.411404582751747e-20,
+        "log_derivative_integral": {
+          "real": 8.978311402446756e-20,
+          "imag": 1.336635999328222e-19
+        },
+        "quadrature_error_estimate": 7.811001573710798e-17,
+        "minimum_sampled_modulus": 0.9999981943235915,
+        "boundary_samples": 1784
+      },
+      "roots": [],
+      "status": "numerically_converged_not_rigorously_certified"
+    },
+    {
+      "index": 1,
+      "H": "0.999999999999999995301269722622",
+      "sigma": "0.000143978001873258959220091454347",
+      "sigma_over_H2": "0.000143978001873258960573119047704",
+      "gap_residual": "-6.906223092676403919957154736e-67",
+      "Einstein_residual": "1.1274503015629486044070182501e-63",
+      "bubble_discrete_poles_z": [
+        {
+          "real": "-0.0000959868701620465579793819797839",
+          "imag": "0.0"
+        },
+        {
+          "real": "-2.99990401312983795344202061802",
+          "imag": "0.0"
+        }
+      ],
+      "continuum_singular_set": "z=-3/2 +/- i u, u>=0; outside the closed right half-disk",
+      "Ward_removable_points_z": [
+        "1",
+        "-4"
+      ],
+      "Ward_residual": {
+        "real": "1.11715415057135014801039310855e-17",
+        "imag": "0.0"
+      },
+      "determinant_poles_inside": 0,
+      "pole_reason": "D is linear in Pi and f_R; all supplied spectral poles are left of Re(z)=0; q=4 is Ward-removable; no A11 division.",
+      "argument_principle_refinements": [
+        {
+          "zeros_minus_poles": 1,
+          "winding": 1.0,
+          "log_derivative_integral": {
+            "real": 1.0000000000000004,
+            "imag": 1.6545167543878233e-18
+          },
+          "quadrature_error_estimate": 1.626534158437629e-14,
+          "minimum_sampled_modulus": 1.006894503989269,
+          "boundary_samples": 1804
+        },
+        {
+          "zeros_minus_poles": 1,
+          "winding": 1.0,
+          "log_derivative_integral": {
+            "real": 1.0000000000000004,
+            "imag": 1.652696826400841e-18
+          },
+          "quadrature_error_estimate": 1.6265341257658357e-14,
+          "minimum_sampled_modulus": 1.006894503989269,
+          "boundary_samples": 1848
+        },
+        {
+          "zeros_minus_poles": 1,
+          "winding": 1.0,
+          "log_derivative_integral": {
+            "real": 1.0000000000000004,
+            "imag": 1.6638860132837701e-18
+          },
+          "quadrature_error_estimate": 1.6265341257658357e-14,
+          "minimum_sampled_modulus": 1.006894503989269,
+          "boundary_samples": 1884
+        }
+      ],
+      "numerical_zero_count": 1,
+      "A11_zero_count_diagnostic": {
+        "zeros_minus_poles": 0,
+        "winding": 9.784472095939722e-19,
+        "log_derivative_integral": {
+          "real": -5.33144533549496e-18,
+          "imag": -3.481185215396135e-18
+        },
+        "quadrature_error_estimate": 1.885343666033386e-15,
+        "minimum_sampled_modulus": 0.9999903463962323,
+        "boundary_samples": 1784
+      },
+      "roots": [
+        {
+          "s_over_H_real": "0.000404094698495011",
+          "s_over_H_imag": "0",
+          "absolute_D_residual": 1.77885634525862e-17,
+          "newton_error_indicator": 8.831962071305495e-21,
+          "quadrature_root_shift": 0.0,
+          "local_winding": 0.9999999999999999,
+          "physical_growth_rate_real": 0.00040409469849501104,
+          "physical_e_folding_time": 2474.6674572181896,
+          "scale_factor_e_folds_per_growth_e_fold": 2474.6674572181896
+        }
+      ],
+      "status": "numerically_converged_not_rigorously_certified"
+    }
+  ],
+  "blockers": [
+    "Background scan refinement is empirical, not an interval proof excluding all tangent or narrowly separated branches, even inside [0.9,1.1].",
+    "Spectral-tail, floating-point and contour error estimates are not rigorous enclosures. A formally certified stability verdict is therefore withheld; numerical counts are labeled as such."
+  ],
+  "background_scan": [
+    {
+      "grid_points": 1001,
+      "algebraic_branch": 0,
+      "positive_mass_points": 504,
+      "gap_min": -0.0012151436338416895,
+      "gap_max": 1.3981181881110262e-05,
+      "seed_intervals": 4
+    },
+    {
+      "grid_points": 1001,
+      "algebraic_branch": 1,
+      "positive_mass_points": 1001,
+      "gap_min": 227585180.3417432,
+      "gap_max": 227585182.0350928,
+      "seed_intervals": 0
+    },
+    {
+      "grid_points": 2001,
+      "algebraic_branch": 0,
+      "positive_mass_points": 1007,
+      "gap_min": -0.0012151436338416895,
+      "gap_max": 1.3981181881110262e-05,
+      "seed_intervals": 4
+    },
+    {
+      "grid_points": 2001,
+      "algebraic_branch": 1,
+      "positive_mass_points": 2001,
+      "gap_min": 227585180.3417432,
+      "gap_max": 227585182.0350928,
+      "seed_intervals": 0
+    },
+    {
+      "grid_points": 4001,
+      "algebraic_branch": 0,
+      "positive_mass_points": 2013,
+      "gap_min": -0.0012151436338416895,
+      "gap_max": 1.3981181881110262e-05,
+      "seed_intervals": 4
+    },
+    {
+      "grid_points": 4001,
+      "algebraic_branch": 1,
+      "positive_mass_points": 4001,
+      "gap_min": 227585180.3417432,
+      "gap_max": 227585182.0350928,
+      "seed_intervals": 0
+    }
+  ],
+  "reference_validation": {
+    "real_axis": [
+      {
+        "z": "0",
+        "Pi_error": "3.04939777247653514291140149317e-14",
+        "D_error": 0.0
+      },
+      {
+        "z": "1e-4",
+        "Pi_error": "4.05754590091656447429748012125e-15",
+        "D_error": 0.0
+      },
+      {
+        "z": "1e-3",
+        "Pi_error": "1.15367110146028438057803412907e-15",
+        "D_error": 0.0
+      },
+      {
+        "z": "1e-2",
+        "Pi_error": "1.63180945629531274306626002975e-16",
+        "D_error": 0.0
+      },
+      {
+        "z": "0.1",
+        "Pi_error": "6.85977228419849636958356106775e-18",
+        "D_error": 0.0
+      },
+      {
+        "z": "1",
+        "Pi_error": "1.12460270169659842330512297648e-17",
+        "D_error": 0.0
+      },
+      {
+        "z": "3",
+        "Pi_error": "2.74535943478412322132637245944e-17",
+        "D_error": 0.0
+      }
+    ],
+    "Ward_residual": {
+      "real": "-7.16444739774636157251906669257e-18",
+      "imag": "0.0"
+    }
+  }
+}

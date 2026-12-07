@@ -1,0 +1,11 @@
+{
+  "candidate_consistent_with_rounding": true,
+  "candidate_absolute_tolerance": "1e-11",
+  "nearby_background_found": true,
+  "exhaustive_background_branch_count": false,
+  "determinant_zero_search": false,
+  "scheme": "Corrected supplied-F-compatible Step B; zero extra R2/Weyl2",
+  "determinant_normalization": "D=-det M; equal perturbation/residual scales H_b^2",
+  "continuum_precision": "float64; empirical order-48/order-96 comparison",
+  "local_precision_digits": 85
+}

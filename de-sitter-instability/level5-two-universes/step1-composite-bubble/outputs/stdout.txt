@@ -1,0 +1,78 @@
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+mpmath already loaded from default channel
+numpy already loaded from default channel
+scipy already loaded from default channel
+No new packages to load
+DE SITTER COMPOSITE BUBBLE — literal spectral-artifact evaluation
+H=mu_ren=1; BD state; sigma=0.00014397800187
+nu    = 1.49995200656492006307595995253
+nu_c  = 1.49990401312984012615191990505
+mc^2  = 0.000287951397000378455759715156353
+B     = 527.786679946630143176585497464
+Pi(0) = 1832901.970889413357630493977724765351429
+Static/discrete arithmetic: 90 decimal digits; continuum: float64 log-gamma.
+No extra factor of two, sign adjustment, or normalization fitting is applied.
+
+Infinite-interval convergence: direct panels plus reciprocal tail
+order    max |continuum(order)-continuum(96)|
+   12    5.845324224651e-14
+   24    1.561251128379e-17
+   48    3.295974604356e-17
+   96    0.000000000000e+00
+
+Finite-cutoff convergence: raw truncations, WITHOUT tail correction
+cutoff order  max |Pi_cut-Pi_infinity|  error_at_s=3
+     8     8  1.566160448220e-03  +1.566160448220e-03
+     8    16  1.566160608220e-03  +1.566160608220e-03
+     8    32  1.566160608220e-03  +1.566160608220e-03
+    16     8  4.299439607506e-04  +4.299439607506e-04
+    16    16  4.299441207503e-04  +4.299441207503e-04
+    16    32  4.299441207503e-04  +4.299441207503e-04
+    32     8  1.103216856429e-04  +1.103216856429e-04
+    32    16  1.103218456426e-04  +1.103218456426e-04
+    32    32  1.103218456426e-04  +1.103218456426e-04
+    64     8  2.776588694786e-05  +2.776588694786e-05
+    64    16  2.776604694759e-05  +2.776604694759e-05
+    64    32  2.776604694760e-05  +2.776604694760e-05
+   128     8  6.953088772858e-06  +6.953088772858e-06
+   128    16  6.953248772583e-06  +6.953248772583e-06
+   128    32  6.953248772583e-06  +6.953248772583e-06
+   256     8  1.738887944663e-06  +1.738887944663e-06
+   256    16  1.739047944382e-06  +1.739047944382e-06
+   256    32  1.739047944451e-06  +1.739047944451e-06
+
+Final bubble values: infinite-interval order 96
+s          Pi_R(s)                  continuum difference       quadrature indicator
+0          1832901.9708894133576    +0.000000000000e+00   0.000e+00
+1e-4       897655.33764822733011    -1.520899279374e-06   6.353e-22
+1e-3       160472.64067018339751    -1.520332923162e-05   0.000e+00
+1e-2       17368.298355037226771    -1.514695167853e-04   7.318e-19
+0.1        1700.9671283425538955    -1.460781429626e-03   2.385e-18
+1          131.93717152982282301    -1.089034994369e-02   3.296e-17
+3          29.310341347928696351    -2.156158065512e-02   1.041e-17
+Indicators are empirical refinement differences, not certified error bounds.
+
+Static susceptibility checks
+Pi_R(0) + derivative of reconstructed F = -8.6041425108e-81
+Pi_R(0) is fixed by the subtraction prescription; this is not an independent spectral sum rule.
+relative step    -central_difference(F)                    residual to Pi_R(0)
+0.1           1851416.1322068020502220814997033    18514.1613174
+0.01          1833085.2794173082951809224063807    183.308527895
+0.001         1832903.8037932166829143859971418    1.83290380333
+0.0001        1832901.9892184332451354985201302    0.0183290198875
+0.00001       1832901.9710727035546909710541044    0.00018329019706
+0.000001      1832901.9708912462596009172911935    1.83290197042e-6
+0.00000001    1832901.9708894135409206910198728    1.83290197042e-10
+
+Supplementary UV-density diagnostic (not a position-space normalization check)
+mu=10: rho/(mu/(8*pi^2))=1.03911704219
+mu=100: rho/(mu/(8*pi^2))=1.00039988124
+mu=1000: rho/(mu/(8*pi^2))=1.0000039997
+
+Position-space comparison cannot be completed using exactly a prescription in this attachment: the supplied version states the abstract product decomposition and A(a), but gives no position-space formula for G_a(x,x'), no definition of its invariant separation variable, and no analytic-continuation or i0/boundary-value prescription. A(a) fixes an asymptotic coefficient, not the full position-space boundary value. In particular, the argument and branch of a candidate hypergeometric propagator, its relation to flat-patch points, and the prescription for the principal-series integral at those points are not specified. Supplying a standard convention would add information rather than follow the stipulated artifact. No comparison points, position-space residuals, or successful position-space check are therefore claimed.
+
+The attachment also does not give F(sigma) itself. Finite differences here use F_primitive=(sigma-2)C(nu)/(16*pi^2), reconstructed from the stated analytic derivative up to an irrelevant sigma-independent constant. This tests differentiation and arithmetic internally, not against an independently supplied coincidence formula. Pi_R(0) equals the analytic susceptibility by the prescribed subtraction anchor; it is not independently predicted by the subtracted integral, which vanishes at s=0.
+
+The displayed continuum errors are refinement diagnostics in float64, not rigorous error bounds. The full spectral density and discrete coefficient are used literally. No determinant, branch search, or root search is performed.

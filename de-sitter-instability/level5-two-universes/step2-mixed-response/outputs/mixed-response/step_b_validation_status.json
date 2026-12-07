@@ -1,0 +1,19 @@
+{
+  "new_contact_derived": false,
+  "new_contact_applied": false,
+  "pure_gauge_W_s1": "-0.008443431970194821451437353014",
+  "diagnostic_W_plus_1_over_12pi2": "-7.164447397746361572519066693e-18",
+  "pure_gauge_s1_pass_at_absolute_1e_minus9": false,
+  "independent_general_q_Ward_test_completed": false,
+  "independent_stress_conservation_test_completed": false,
+  "density_residuals_are_reconstruction_identities": true,
+  "ward_consistent_step_b_completed": false,
+  "static_checks": {
+    "F_R_static_minus_H_derivative_over_24": "-2.245879376284901016984024833e-81",
+    "external_T_R_static_minus_H_derivative_over_24": "3.233560956470028907805547837e-85",
+    "external_T_sigma_static_minus_direct_derivative": "2.694828387016478200707904399e-80",
+    "Pi0_plus_F_sigma": "0.0"
+  },
+  "missing_input": "Exact bilocal common Hadamard subtraction and conserved stress point-splitting prescription",
+  "numerics": "85-digit local/discrete arithmetic; float64 continuum; empirical refinements"
+}

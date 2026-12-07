@@ -1,0 +1,50 @@
+Kelvin frequency threshold check: q = rho/rho_Lambda, H > 0
+f_ell(q) = omega_squared/H_squared = ell*(q*(ell-1)/(2*ell+1)-1)
+Method: positive-q doubling search followed by bisection.
+Analytic thresholds are used only after the numerical searches.
+
+ell = 2
+  Discovered bracket: [4, 8]
+  Bracket values: -4.000000000000e-01, +1.200000000000e+00
+  Doubling expansions: 5; bisection iterations: 2
+  Numerical root q: 5
+  Residual f_ell(q): +0.000000000000e+00
+  Analytic threshold: 5
+  Numerical minus analytic: +0.000000000000e+00
+  Left probe:  q = 4.999995, f = -1.999999999835e-06 (negative)
+  Right probe: q = 5.000005, f = +1.999999999835e-06 (positive)
+  Exact slope: 2/5 > 0
+
+ell = 3
+  Discovered bracket: [2, 4]
+  Bracket values: -1.285714285714e+00, +4.285714285714e-01
+  Doubling expansions: 4; bisection iterations: 2
+  Numerical root q: 3.5
+  Residual f_ell(q): +0.000000000000e+00
+  Analytic threshold: 7/2
+  Numerical minus analytic: +0.000000000000e+00
+  Left probe:  q = 3.4999965, f = -3.000000000086e-06 (negative)
+  Right probe: q = 3.5000035, f = +2.999999999753e-06 (positive)
+  Exact slope: 6/7 > 0
+
+ell = 4
+  Discovered bracket: [2, 4]
+  Bracket values: -1.333333333333e+00, +1.333333333333e+00
+  Doubling expansions: 4; bisection iterations: 1
+  Numerical root q: 3
+  Residual f_ell(q): +0.000000000000e+00
+  Analytic threshold: 3
+  Numerical minus analytic: +0.000000000000e+00
+  Left probe:  q = 2.999997, f = -4.000000000115e-06 (negative)
+  Right probe: q = 3.000003, f = +4.000000000559e-06 (positive)
+  Exact slope: 4/3 > 0
+
+Completeness on the entire positive half-line:
+Each f_ell is affine and continuous, with slope ell*(ell-1)/(2*ell+1) > 0.
+Its continuous extension has f_ell(0) = -ell < 0, and f_ell(q) tends to +infinity as q tends to +infinity.
+Thus each ell has exactly one positive root. The doubling search must eventually bracket it;
+strict monotonicity rules out any additional positive roots outside the searched intervals.
+A finite sampled domain alone would not establish completeness.
+For all positive q below each root, omega_squared < 0; above it, omega_squared > 0, since H_squared > 0.
+At each root the mode is marginal. All three thresholds lie above the hydrostatic lower bound q = 2.
+This numerical check validates the algebraic thresholds, not the underlying fluid model.

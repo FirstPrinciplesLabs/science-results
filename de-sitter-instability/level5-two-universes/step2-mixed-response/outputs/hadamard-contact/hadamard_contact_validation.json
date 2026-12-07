@@ -1,0 +1,22 @@
+{
+  "completion": "F-compatible local covariant prescription",
+  "unmodified_H0_matches_supplied_F": false,
+  "forced_F_shift": "R/(288*pi^2)",
+  "forced_action_shift": "-integral sqrt(-g) sigma R/(576*pi^2)",
+  "extra_R_squared_or_Weyl_squared_added": false,
+  "contact_fitted_to_spectral_residual": false,
+  "symbolic_mixed_reciprocity_general_q": true,
+  "symbolic_gauge_cancellation_using_analytic_Ward_sum_rule": true,
+  "spectral_Ward_residual": "-7.164447397746361572519067e-18",
+  "spectral_Ward_absolute_1e_minus9_pass": true,
+  "static_checks": {
+    "F_R_minus_F_H_over_24": "-2.245879376284901016984025e-81",
+    "T_R_minus_T_H_over_24": "3.233560956470028907805548e-85",
+    "T_sigma_minus_direct_derivative": "2.694828387016478200707904e-80"
+  },
+  "independent_tensor_kernel_conservation_test": false,
+  "energy_checks_are_reconstruction_identities": true,
+  "s1_curvature_response": "analytic continuation, not direct response of a pure gauge",
+  "numerical_precision": "85-digit local/pole; float64 full continuum; empirical convergence",
+  "strict_unmodified_common_Hadamard_interpretation": "incompatible with supplied F by -R/(288*pi^2)"
+}
